@@ -51,7 +51,7 @@ Formula1_Data_Analytics_Portfolio/
 
 ## Notes
 
-This repository is a portfolio adaptation of an academic project. The supplied SQL scripts were not included in the uploaded archive; add the 12 `.sql` files from the local `SQL/Data_Analysis` folder before publishing the complete SQL component. Review the report and slides for any institution-specific details you do not want to make public.
+This repository is a portfolio adaptation of an academic project. It includes 12 SQL analysis scripts in the `sql/` directory, an R-based data analysis workflow, visualizations, project documentation, and presentation materials.
 
 ## Data source and attribution
 
